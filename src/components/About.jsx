@@ -67,14 +67,14 @@ export default function About({ bp }) {
   return (
     <section id="about" className="section about">
       <div className="container">
-        <SectionHead index="02" kicker="About" title="Engineer by trade, *craftsman* by habit." />
+        <SectionHead index="02" kicker="About" title="Developer by trade, *craftsman* by habit." />
 
         <div className="about__grid">
           <div className="about__text">
             <ScrollStory />
             <Reveal className="about__body" delay={0.1}>
               <p>
-                I'm Sharon K Varghese, a Software Engineer at Quest Innovative Solutions in Kochi.
+                I'm Sharon K Varghese, a Software Developer at Quest Innovative Solutions in Kochi.
                 I rejoined Quest on August 10, 2026 after a year and a half there as a trainee,
                 shipping full-stack products with React, Angular and Django. Online I go by{' '}
                 <b>sh46on</b> — the SV mark around this site is mine.

@@ -53,7 +53,7 @@ const llms = `# ${PERSON.name}
 Website: ${SITE_URL}/
 
 ## About
-- Software Engineer at Quest Innovative Solutions, Kochi, since 10 August 2026.
+- Software Developer at Quest Innovative Solutions, Kochi, since 10 August 2026.
 - Previously Software Engineer Trainee (Jun 2024 – Dec 2025) and Python Full-Stack Developer Intern (Mar – Jun 2024) at Quest Innovative Solutions.
 - Earlier: Fire Alarm Technician at Naffco Electro Mechanical Co., Abu Dhabi.
 - Works with React, Angular, JavaScript, Python, Django, Django REST Framework, MySQL, MongoDB, Firebase, Docker and AWS S3.

@@ -5,7 +5,7 @@ export const profile = {
   middle: 'K.',
   last: 'Varghese',
   full: 'Sharon K Varghese',
-  role: 'Software Engineer',
+  role: 'Software Developer',
   company: 'Quest Innovative Solutions',
   since: 'Aug 10, 2026',
   location: 'Kochi, Kerala',
@@ -124,7 +124,7 @@ export const gallery = [
 export const experience = [
   {
     when: 'Aug 2026 — Present',
-    role: 'Software Engineer',
+    role: 'Software Developer',
     org: 'Quest Innovative Solutions',
     place: 'Kochi',
     current: true,
@@ -194,7 +194,7 @@ export const skills = [
   {
     title: 'AI',
     note: 'Currently going deeper',
-    items: ['GenAI', 'Genkit', 'AI-assisted engineering'],
+    items: ['GenAI', 'AI-assisted Engineering', 'AI-assisted Testing', 'AI-assisted Design'],
   },
   {
     title: 'How I work',

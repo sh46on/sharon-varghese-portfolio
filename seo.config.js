@@ -16,14 +16,14 @@ export const INDEXNOW_KEY = 'dd3a0828d96cf90034d22633cc5ee43d'
 export const PERSON = {
   name: 'Sharon K Varghese',
   aliases: ['Sharon', 'Sharon Varghese', 'sh46on', 'sh.46.on', 'SV'],
-  role: 'Software Engineer',
+  role: 'Software Developer',
   company: 'Quest Innovative Solutions',
   location: 'Kochi, Kerala, India',
 }
 
 // Images listed in the sitemap so they can appear in image search for the name.
 export const SITEMAP_IMAGES = [
-  ['og-image.jpg', 'Sharon K Varghese — Software Engineer, Kochi'],
+  ['og-image.jpg', 'Sharon K Varghese — Software Developer, Kochi'],
   ['img/forest.webp', 'Sharon K Varghese'],
   ['img/studio.webp', 'Sharon Varghese — studio portrait'],
   ['img/park-2.webp', 'Sharon Varghese (sh46on)'],

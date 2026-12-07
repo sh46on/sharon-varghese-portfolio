@@ -32,7 +32,7 @@ const RING_R = 45
 const RING_LEN = 2 * Math.PI * RING_R
 
 function Badge() {
-  const parts = ['SOFTWARE ENGINEER', 'KOCHI', 'SINCE 2024']
+  const parts = ['SOFTWARE Developer', 'KOCHI', 'SINCE 2024']
   return (
     <a
       href="#work"
@@ -159,7 +159,7 @@ export default function Hero({ ready, bp }) {
         transition={{ duration: 1, delay: 1.1 }}
       >
         <div><dt>Based in</dt><dd>{profile.location}</dd></div>
-        <div><dt>Currently</dt><dd>Software Engineer</dd></div>
+        <div><dt>Currently</dt><dd>Software Developer</dd></div>
         <div><dt>Stack</dt><dd>React · Django</dd></div>
       </motion.dl>
     </>
@@ -178,7 +178,7 @@ export default function Hero({ ready, bp }) {
         srcSet={srcSet('/img/forest.webp')}
         sizes="(max-width: 639px) 84vw, (max-width: 1023px) 70vw, 36vw"
         decoding="async"
-        alt="Sharon K Varghese, Software Engineer in Kochi"
+        alt="Sharon K Varghese, Software Developer in Kochi"
         fetchPriority="high"
         style={{ scale: imgScale }}
       />

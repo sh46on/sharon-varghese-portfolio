@@ -129,7 +129,7 @@ function Brand() {
       <Monogram size={38} />
       <span className="brand__text">
         <b>Sharon Varghese</b>
-        <small>Software Engineer</small>
+        <small>Software Developer</small>
       </span>
     </a>
   )
